@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.pytest_cache/
+
+# Models, checkpoints, and outputs
+models/
+checkpoints/
+logs/
+outputs/
+*.pdf
+chore/
